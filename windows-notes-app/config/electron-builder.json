@@ -1,0 +1,49 @@
+{
+  "appId": "com.example.windowsnotesapp",
+  "productName": "Windows Notes App",
+  "files": [
+    "dist/**/*",
+    "public/**/*",
+    "src/**/*"
+  ],
+  "directories": {
+    "output": "release"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "public/icon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": true,
+    "allowElevation": true,
+    "runAfterFinish": true
+  },
+  "build": {
+    "appId": "com.example.windowsnotesapp",
+    "productName": "Windows Notes App",
+    "files": [
+      "dist/**/*",
+      "public/**/*",
+      "src/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "public/icon.ico"
+    }
+  }
+}

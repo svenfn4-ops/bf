@@ -1,0 +1,46 @@
+{
+  "name": "windows-notes-app",
+  "version": "1.0.0",
+  "description": "A note-taking application for Windows with features similar to Obsidian Notes, including AI core, Google Drive integration, and Vault management.",
+  "main": "src/main/main.ts",
+  "scripts": {
+    "start": "sh scripts/start.sh",
+    "build": "sh scripts/package.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/windows-notes-app.git"
+  },
+  "keywords": [
+    "notes",
+    "electron",
+    "react",
+    "ai",
+    "google-drive",
+    "vault"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^latest",
+    "react": "^latest",
+    "react-dom": "^latest",
+    "react-scripts": "^latest"
+  },
+  "devDependencies": {
+    "typescript": "^latest",
+    "eslint": "^latest",
+    "prettier": "^latest"
+  },
+  "build": {
+    "appId": "com.yourname.windowsnotesapp",
+    "files": [
+      "dist/**/*",
+      "src/**/*",
+      "public/**/*"
+    ],
+    "directories": {
+      "buildResources": "assets"
+    }
+  }
+}
